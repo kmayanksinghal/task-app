@@ -9,7 +9,7 @@ import {
     Settings,
     Menu,
     X,
-    search,
+    Search,
     Bell,
     User
 } from 'lucide-react';
